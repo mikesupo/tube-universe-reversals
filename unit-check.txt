@@ -1,0 +1,11 @@
+Rational grid, increasing supply | 7200 total
+A 325
+B 1862
+BA 338
+inadmissible 4675
+included capacity endpoint 98
+lower ratio equality 63
+upper ratio equality 92
+Pure swaps | 572 ties
+Fixed (1,1,2) | BAB | inventory gaps -1/8 1/8 -1/8
+PASS | 0 disagreements

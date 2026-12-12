@@ -1,0 +1,2 @@
+PASS | density B A B A B A | cumulative length A B A B A B | withdrawal A B A B A B
+Construction only. One passive readout. The archived two-site code is unchanged.

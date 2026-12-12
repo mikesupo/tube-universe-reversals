@@ -1,0 +1,3 @@
+REJECTED | lower the proposed ceiling | Lean type mismatch
+REJECTED | change the excess law | Lean type mismatch
+PASS | 2 deliberate mutations rejected. These checks concern the proof interface.

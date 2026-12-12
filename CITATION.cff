@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the archived release on Zenodo."
+title: "When the Stronger Pull Switches"
+version: "3.2"
+date-released: 2026-12-11
+doi: 10.5281/zenodo.25111913
+license: Apache-2.0
+repository-code: "https://github.com/mikesupo/tube-universe-reversals"
+authors:
+  - family-names: Moniz
+    given-names: Michael S.
+    orcid: "https://orcid.org/0009-0002-7869-5183"
+    affiliation: "S.A.I.L. (Solo Artificial Intelligence Laboratory)"
+preferred-citation:
+  type: report
+  title: "When the Stronger Pull Switches"
+  version: "3.2"
+  year: 2026
+  doi: 10.5281/zenodo.25111913
+  publisher:
+    name: Zenodo
+  authors:
+    - family-names: Moniz
+      given-names: Michael S.
+      orcid: "https://orcid.org/0009-0002-7869-5183"

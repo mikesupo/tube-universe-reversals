@@ -1,0 +1,4 @@
+mixed A 862 B 826 tie 348
+equal A 0 B 1500 tie 536
+swap A 0 B 0 tie 2036
+6108 samples | 0 disagreements

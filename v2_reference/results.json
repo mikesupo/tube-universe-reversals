@@ -1,0 +1,193 @@
+{
+  "n_pairs": 6108,
+  "evaluations": 12216,
+  "tolerance": 1e-10,
+  "max_errors": {
+    "level": 2.220446049250313e-16,
+    "tension": 2.220446049250313e-16,
+    "material": 3.552713678800501e-15,
+    "bound": 2.220446049250313e-16,
+    "transfer": 1.1102230246251565e-16,
+    "bisection_delta": 4.440892098500626e-16,
+    "archive": 4.440892098500626e-16,
+    "crossing": 0.0
+  },
+  "settings": [
+    {
+      "case": "mixed",
+      "rho": 0.6,
+      "v": 2.0,
+      "n": 509,
+      "sequence": [
+        "A",
+        "B"
+      ],
+      "changes": 1,
+      "A": 217,
+      "B": 204,
+      "ties": 88,
+      "minimum": -0.0012740473580836742,
+      "maximum": 0.0045455716052487105
+    },
+    {
+      "case": "equal",
+      "rho": 0.6,
+      "v": 2.0,
+      "n": 509,
+      "sequence": [
+        "B"
+      ],
+      "changes": 0,
+      "A": 0,
+      "B": 371,
+      "ties": 138,
+      "minimum": -0.006745403367102609,
+      "maximum": 0.0
+    },
+    {
+      "case": "swap",
+      "rho": 0.6,
+      "v": 2.0,
+      "n": 509,
+      "sequence": [],
+      "changes": 0,
+      "A": 0,
+      "B": 0,
+      "ties": 509,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    {
+      "case": "mixed",
+      "rho": 0.2,
+      "v": 2.0,
+      "n": 509,
+      "sequence": [
+        "A",
+        "B"
+      ],
+      "changes": 1,
+      "A": 217,
+      "B": 204,
+      "ties": 88,
+      "minimum": -0.00014156081756477867,
+      "maximum": 0.0005050635116943258
+    },
+    {
+      "case": "equal",
+      "rho": 0.2,
+      "v": 2.0,
+      "n": 509,
+      "sequence": [
+        "B"
+      ],
+      "changes": 0,
+      "A": 0,
+      "B": 371,
+      "ties": 138,
+      "minimum": -0.0007494892630115491,
+      "maximum": 0.0
+    },
+    {
+      "case": "swap",
+      "rho": 0.2,
+      "v": 2.0,
+      "n": 509,
+      "sequence": [],
+      "changes": 0,
+      "A": 0,
+      "B": 0,
+      "ties": 509,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    {
+      "case": "mixed",
+      "rho": 0.6,
+      "v": 20.0,
+      "n": 509,
+      "sequence": [
+        "A",
+        "B"
+      ],
+      "changes": 1,
+      "A": 214,
+      "B": 209,
+      "ties": 86,
+      "minimum": -0.00048129668971497175,
+      "maximum": 0.0017579374707807904
+    },
+    {
+      "case": "equal",
+      "rho": 0.6,
+      "v": 20.0,
+      "n": 509,
+      "sequence": [
+        "B"
+      ],
+      "changes": 0,
+      "A": 0,
+      "B": 379,
+      "ties": 130,
+      "minimum": -0.002537733285993937,
+      "maximum": 0.0
+    },
+    {
+      "case": "swap",
+      "rho": 0.6,
+      "v": 20.0,
+      "n": 509,
+      "sequence": [],
+      "changes": 0,
+      "A": 0,
+      "B": 0,
+      "ties": 509,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    {
+      "case": "mixed",
+      "rho": 0.2,
+      "v": 20.0,
+      "n": 509,
+      "sequence": [
+        "A",
+        "B"
+      ],
+      "changes": 1,
+      "A": 214,
+      "B": 209,
+      "ties": 86,
+      "minimum": -5.347740996830552e-05,
+      "maximum": 0.00019532638564245808
+    },
+    {
+      "case": "equal",
+      "rho": 0.2,
+      "v": 20.0,
+      "n": 509,
+      "sequence": [
+        "B"
+      ],
+      "changes": 0,
+      "A": 0,
+      "B": 379,
+      "ties": 130,
+      "minimum": -0.0002819703651102401,
+      "maximum": 0.0
+    },
+    {
+      "case": "swap",
+      "rho": 0.2,
+      "v": 20.0,
+      "n": 509,
+      "sequence": [],
+      "changes": 0,
+      "A": 0,
+      "B": 0,
+      "ties": 509,
+      "minimum": 0.0,
+      "maximum": 0.0
+    }
+  ]
+}
